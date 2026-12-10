@@ -1,0 +1,452 @@
+{
+ "dataset": "Schedule of Federal Grant Awards 2015-Present (Schedule_of_Federal_Grant_Awards_2015_Present_view, ArcGIS FeatureServer layer 0, table Schedule_of_Federal_Grant_Awards_2015_Present_tbl), Metropolitan Government of Nashville and Davidson County",
+ "snapshot_date": "2026-12-10",
+ "rows": 1964,
+ "server_count": 1964,
+ "unit": "one row = one grant award line as published in the schedule, with its Fiscal_Year, Program_Title, Federal_CFDA_Number, Grant_Period, Expenditures_Distributions, Amounts_Passed_Through_to_Subre, Grantor and Department_Name as recorded.",
+ "basis": "Expenditures_Distributions (integer dollars as recorded) is the basis for every expenditure total and share. Amounts_Passed_Through_to_Subre is a string field in the service; it is parsed by stripping commas and dollar signs, blanks are treated as no amount recorded (contributing no parsed dollars), and the parsed total and its share state that basis.",
+ "total_expenditures_dollars": 2920004908.0,
+ "expenditures": {
+  "null_or_unparseable": 0,
+  "zero_rows": 254,
+  "negative_rows": 31,
+  "negative_dollars": -4170135.0,
+  "median": 110681.0,
+  "mean": 1486764.21,
+  "max": 183522872.0,
+  "min": -2156651.0
+ },
+ "passthrough": {
+  "raw_field_type": "string",
+  "blank_rows": 1,
+  "parsed_rows": 1963,
+  "unparseable_rows": 0,
+  "zero_rows": 1916,
+  "negative_rows": 0,
+  "total_parsed_dollars": 47545701.03,
+  "share_of_total_expenditures_pct": 1.63,
+  "rows_with_passthrough_gt_zero": 47,
+  "rows_passthrough_gt_expenditures": 35,
+  "median_parsed": 0.0,
+  "mean_parsed": 24220.94
+ },
+ "by_fiscal_year": {
+  "FY 16": {
+   "rows": 213,
+   "dollars": 173414000.0,
+   "share_pct": 5.94
+  },
+  "FY 17": {
+   "rows": 226,
+   "dollars": 175171265.0,
+   "share_pct": 6.0
+  },
+  "FY 18": {
+   "rows": 217,
+   "dollars": 174500155.0,
+   "share_pct": 5.98
+  },
+  "FY 19": {
+   "rows": 224,
+   "dollars": 177470465.0,
+   "share_pct": 6.08
+  },
+  "FY 20": {
+   "rows": 204,
+   "dollars": 168734765.0,
+   "share_pct": 5.78
+  },
+  "FY 21": {
+   "rows": 172,
+   "dollars": 369644503.0,
+   "share_pct": 12.66
+  },
+  "FY 22": {
+   "rows": 174,
+   "dollars": 411989745.0,
+   "share_pct": 14.11
+  },
+  "FY 23": {
+   "rows": 180,
+   "dollars": 407186234.0,
+   "share_pct": 13.94
+  },
+  "FY 24": {
+   "rows": 178,
+   "dollars": 478697066.0,
+   "share_pct": 16.39
+  },
+  "FY 25": {
+   "rows": 176,
+   "dollars": 383196710.0,
+   "share_pct": 13.12
+  }
+ },
+ "grantors": {
+  "distinct": 77,
+  "top10": [
+   {
+    "name": "U.S. DEPARTMENT OF EDUCATION",
+    "dollars": 573601287.0,
+    "share_pct": 19.64,
+    "rows": 147
+   },
+   {
+    "name": "U.S. DEPARTMENT OF EDUCATION:",
+    "dollars": 466617249.0,
+    "share_pct": 15.98,
+    "rows": 298
+   },
+   {
+    "name": "U.S. DEPARTMENT OF AGRICULTURE:",
+    "dollars": 282709709.0,
+    "share_pct": 9.68,
+    "rows": 115
+   },
+   {
+    "name": "U.S. DEPARTMENT OF TREASURY",
+    "dollars": 250465095.0,
+    "share_pct": 8.58,
+    "rows": 14
+   },
+   {
+    "name": "U.S. DEPARTMENT OF AGRICULTURE",
+    "dollars": 239905599.0,
+    "share_pct": 8.22,
+    "rows": 59
+   },
+   {
+    "name": "U.S DEPARTMENT OF EDUCATION",
+    "dollars": 228919503.0,
+    "share_pct": 7.84,
+    "rows": 54
+   },
+   {
+    "name": "U.S. DEPARTMENT OF HEALTH AND HUMAN SERVICES:",
+    "dollars": 177024877.0,
+    "share_pct": 6.06,
+    "rows": 356
+   },
+   {
+    "name": "U.S. DEPARTMENT OF TREASURY:",
+    "dollars": 126604777.0,
+    "share_pct": 4.34,
+    "rows": 7
+   },
+   {
+    "name": "U.S. DEPARTMENT OF DEFENSE",
+    "dollars": 64766072.0,
+    "share_pct": 2.22,
+    "rows": 60
+   },
+   {
+    "name": "U.S. DEPARTMENT OF THE TREASURY",
+    "dollars": 63418245.0,
+    "share_pct": 2.17,
+    "rows": 2
+   }
+  ],
+  "top1_share_pct": 19.64,
+  "top3_share_pct": 45.31,
+  "top5_share_pct": 62.1,
+  "top10_share_pct": 84.73
+ },
+ "departments": {
+  "distinct": 68,
+  "top10": [
+   {
+    "name": "Metro Nashville Public Schools",
+    "dollars": 761140829.0,
+    "share_pct": 26.07,
+    "rows": 391
+   },
+   {
+    "name": "METRO NASHVILLE PUBLIC SCHOOL",
+    "dollars": 749628441.0,
+    "share_pct": 25.67,
+    "rows": 197
+   },
+   {
+    "name": "Metro Nashville Public School",
+    "dollars": 197088555.0,
+    "share_pct": 6.75,
+    "rows": 54
+   },
+   {
+    "name": "FINANCE DEPARTMENT",
+    "dollars": 195667994.0,
+    "share_pct": 6.7,
+    "rows": 15
+   },
+   {
+    "name": "Metro Action Commission",
+    "dollars": 132060593.0,
+    "share_pct": 4.52,
+    "rows": 79
+   },
+   {
+    "name": "METRO ACTION",
+    "dollars": 106756076.0,
+    "share_pct": 3.66,
+    "rows": 46
+   },
+   {
+    "name": "Finance & Multiple Departments",
+    "dollars": 104297491.0,
+    "share_pct": 3.57,
+    "rows": 1
+   },
+   {
+    "name": "Health",
+    "dollars": 97056618.0,
+    "share_pct": 3.32,
+    "rows": 298
+   },
+   {
+    "name": "Metro Action",
+    "dollars": 88578425.0,
+    "share_pct": 3.03,
+    "rows": 22
+   },
+   {
+    "name": "WATER & SEWER",
+    "dollars": 86128409.0,
+    "share_pct": 2.95,
+    "rows": 13
+   }
+  ],
+  "top1_share_pct": 26.07,
+  "top3_share_pct": 58.49,
+  "top5_share_pct": 69.71,
+  "top10_share_pct": 86.25
+ },
+ "programs": {
+  "distinct": 780,
+  "top10": [
+   {
+    "name": "COVID 19 - Elementary and Secondary School Emergency Relief (ESSER) 3.0 Grant ",
+    "dollars": 207694680.0,
+    "share_pct": 7.11,
+    "rows": 2
+   },
+   {
+    "name": "National School Lunch Program - Lunch, Metro Public Schools",
+    "dollars": 148851521.0,
+    "share_pct": 5.1,
+    "rows": 9
+   },
+   {
+    "name": "Title I Non-Enhanced Option",
+    "dollars": 148451826.0,
+    "share_pct": 5.08,
+    "rows": 13
+   },
+   {
+    "name": "Title I, Part A",
+    "dollars": 147396682.0,
+    "share_pct": 5.05,
+    "rows": 4
+   },
+   {
+    "name": "COVID 19 - American Rescue Plan Funding 21-24",
+    "dollars": 147196783.0,
+    "share_pct": 5.04,
+    "rows": 2
+   },
+   {
+    "name": "COVID 19 - Coronavirus Relief Fund",
+    "dollars": 121122775.0,
+    "share_pct": 4.15,
+    "rows": 2
+   },
+   {
+    "name": "National School Breakfast Program - Metro Public Schools",
+    "dollars": 92778384.0,
+    "share_pct": 3.18,
+    "rows": 11
+   },
+   {
+    "name": "COVID-19 - Elementary and Secondary School Emergency Relief (ESSER) 3.0 Grant ",
+    "dollars": 82911799.0,
+    "share_pct": 2.84,
+    "rows": 1
+   },
+   {
+    "name": "IDEA, Part B",
+    "dollars": 82587471.0,
+    "share_pct": 2.83,
+    "rows": 4
+   },
+   {
+    "name": "Head Start",
+    "dollars": 78594133.0,
+    "share_pct": 2.69,
+    "rows": 12
+   }
+  ],
+  "top1_share_pct": 7.11,
+  "top3_share_pct": 17.29,
+  "top10_share_pct": 43.07
+ },
+ "cfda_top10": [
+  {
+   "cfda": "0",
+   "dollars": 618737336.0,
+   "share_pct": 21.19,
+   "rows": 126
+  },
+  {
+   "cfda": "10.555",
+   "dollars": 320518954.0,
+   "share_pct": 10.98,
+   "rows": 48
+  },
+  {
+   "cfda": "84.01",
+   "dollars": 312065281.0,
+   "share_pct": 10.69,
+   "rows": 76
+  },
+  {
+   "cfda": "21.027",
+   "dollars": 297706692.0,
+   "share_pct": 10.2,
+   "rows": 10
+  },
+  {
+   "cfda": "84.027",
+   "dollars": 183715369.0,
+   "share_pct": 6.29,
+   "rows": 54
+  },
+  {
+   "cfda": "93.6",
+   "dollars": 150529451.0,
+   "share_pct": 5.16,
+   "rows": 21
+  },
+  {
+   "cfda": "21.019",
+   "dollars": 121265405.0,
+   "share_pct": 4.15,
+   "rows": 5
+  },
+  {
+   "cfda": "10.553",
+   "dollars": 104898034.0,
+   "share_pct": 3.59,
+   "rows": 12
+  },
+  {
+   "cfda": "21.023",
+   "dollars": 75614325.0,
+   "share_pct": 2.59,
+   "rows": 10
+  },
+  {
+   "cfda": "97.036",
+   "dollars": 75455867.0,
+   "share_pct": 2.58,
+   "rows": 28
+  }
+ ],
+ "passthrough_by_top_grantors": [
+  {
+   "grantor": "U.S. DEPARTMENT OF EDUCATION",
+   "expenditures": 573601287.0,
+   "passthrough_parsed_dollars": 0.0,
+   "passthrough_share_pct": 0.0,
+   "rows": 147
+  },
+  {
+   "grantor": "U.S. DEPARTMENT OF EDUCATION:",
+   "expenditures": 466617249.0,
+   "passthrough_parsed_dollars": 0.0,
+   "passthrough_share_pct": 0.0,
+   "rows": 298
+  },
+  {
+   "grantor": "U.S. DEPARTMENT OF AGRICULTURE:",
+   "expenditures": 282709709.0,
+   "passthrough_parsed_dollars": 0.0,
+   "passthrough_share_pct": 0.0,
+   "rows": 115
+  },
+  {
+   "grantor": "U.S. DEPARTMENT OF TREASURY",
+   "expenditures": 250465095.0,
+   "passthrough_parsed_dollars": 18717490.0,
+   "passthrough_share_pct": 7.47,
+   "rows": 14
+  },
+  {
+   "grantor": "U.S. DEPARTMENT OF AGRICULTURE",
+   "expenditures": 239905599.0,
+   "passthrough_parsed_dollars": 0.0,
+   "passthrough_share_pct": 0.0,
+   "rows": 59
+  },
+  {
+   "grantor": "U.S DEPARTMENT OF EDUCATION",
+   "expenditures": 228919503.0,
+   "passthrough_parsed_dollars": 0.0,
+   "passthrough_share_pct": 0.0,
+   "rows": 54
+  },
+  {
+   "grantor": "U.S. DEPARTMENT OF HEALTH AND HUMAN SERVICES:",
+   "expenditures": 177024877.0,
+   "passthrough_parsed_dollars": 3888584.0,
+   "passthrough_share_pct": 2.2,
+   "rows": 356
+  },
+  {
+   "grantor": "U.S. DEPARTMENT OF TREASURY:",
+   "expenditures": 126604777.0,
+   "passthrough_parsed_dollars": 393750.16,
+   "passthrough_share_pct": 0.31,
+   "rows": 7
+  },
+  {
+   "grantor": "U.S. DEPARTMENT OF DEFENSE",
+   "expenditures": 64766072.0,
+   "passthrough_parsed_dollars": 3848732.0,
+   "passthrough_share_pct": 5.94,
+   "rows": 60
+  },
+  {
+   "grantor": "U.S. DEPARTMENT OF THE TREASURY",
+   "expenditures": 63418245.0,
+   "passthrough_parsed_dollars": 0.0,
+   "passthrough_share_pct": 0.0,
+   "rows": 2
+  }
+ ],
+ "human_scale_derived": {
+  "fiscal_years_present": [
+   "FY 16",
+   "FY 17",
+   "FY 18",
+   "FY 19",
+   "FY 20",
+   "FY 21",
+   "FY 22",
+   "FY 23",
+   "FY 24",
+   "FY 25"
+  ],
+  "n_fiscal_years": 10,
+  "total_per_fiscal_year_avg_derived": 292000490.8,
+  "total_per_day_derived": 800001.34,
+  "note": "Derived: total divided by the number of distinct Fiscal_Year values present, and by that count x 365 for per-day."
+ },
+ "five_year_halves_derived": {
+  "FY16_FY20_dollars": 869290650.0,
+  "FY16_FY20_share_pct": 29.77,
+  "FY21_FY25_dollars": 2050714258.0,
+  "FY21_FY25_share_pct": 70.23,
+  "FY16_FY20_avg_per_year": 173858130.0,
+  "FY21_FY25_avg_per_year": 410142851.6,
+  "ratio_second_to_first": 2.36
+ }
+}

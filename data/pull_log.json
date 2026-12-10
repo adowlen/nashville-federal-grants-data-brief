@@ -1,0 +1,19 @@
+{
+ "server_count": 1964,
+ "pulled": 1964,
+ "source": "https://services2.arcgis.com/HdTo6HJqh92wn4D8/ArcGIS/rest/services/Schedule_of_Federal_Grant_Awards_2015_Present_view/FeatureServer/0",
+ "fields": [
+  "OBJECTID",
+  "Fiscal_Year",
+  "Program_Title",
+  "Federal_CFDA_Number",
+  "Contract_Number_Pass_Through_En",
+  "Grant_Period",
+  "Expenditures_Distributions",
+  "Amounts_Passed_Through_to_Subre",
+  "Grantor",
+  "Department_Code",
+  "Department_Name"
+ ],
+ "snapshot_date": "2026-12-10"
+}

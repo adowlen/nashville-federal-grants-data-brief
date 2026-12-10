@@ -1,0 +1,21 @@
+{
+ "checks": {
+  "rows_match": true,
+  "total_close": true,
+  "passthrough_total_close": true,
+  "top_grantor_match": true,
+  "top_department_match": true,
+  "median_close": true,
+  "year_sum_close": true,
+  "passthrough_share_close": true
+ },
+ "all_pass": true,
+ "recomputed": {
+  "rows": 1964,
+  "total": 2920004908.0,
+  "passthrough_total": 47545701.03,
+  "top_grantor": "U.S. DEPARTMENT OF EDUCATION",
+  "top_department": "Metro Nashville Public Schools",
+  "median": 110681.0
+ }
+}
